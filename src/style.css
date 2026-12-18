@@ -1,0 +1,6 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+:root { color:white; background:#0b1120; font-family:Consolas, monospace; }
+button:enabled { cursor:pointer; font-weight:bold; }
+:focus-visible { outline:3px solid white; outline-offset:3px; }

@@ -1,0 +1,26 @@
+{
+    "name":  "sivlilik",
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite",
+                    "test":  "vitest run",
+                    "build":  "tsc --noEmit \u0026\u0026 vite build"
+                },
+    "dependencies":  {
+                         "framer-motion":  "^15.0.3",
+                         "lucide-react":  "^1.94.0",
+                         "peerjs":  "^1.5.5",
+                         "react":  "^19.3.1",
+                         "react-dom":  "^19.3.1"
+                     },
+    "devDependencies":  {
+                            "@tailwindcss/vite":  "^4.3.5",
+                            "@types/react":  "^19.3.4",
+                            "@types/react-dom":  "^19.3.0",
+                            "tailwindcss":  "^4.3.5",
+                            "typescript":  "^7.0.2",
+                            "vite":  "^8.4.4",
+                            "vitest":  "^5.1.2"
+                        }
+}
